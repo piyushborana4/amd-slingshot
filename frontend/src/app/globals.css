@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-surface: #10141a;
+  --color-surface-dim: #10141a;
+  --color-surface-container-lowest: #0a0e14;
+  --color-surface-container-low: #181c22;
+  --color-surface-container: #1c2026;
+  --color-surface-container-high: #262a31;
+  --color-surface-container-highest: #31353c;
+  --color-surface-variant: #31353c;
+  --color-surface-bright: #353940;
+  
+  --color-primary: #efffe3;
+  --color-primary-container: #39FF14;
+  --color-primary-fixed: #79ff5b;
+  --color-primary-fixed-dim: #2ae500;
+  
+  --color-secondary: #59d8de;
+  --color-secondary-container: #04a9af;
+  --color-secondary-fixed: #79f5fb;
+
+  --color-tertiary: #fff9f5;
+  --color-tertiary-container: #ffd7a5;
+  
+  --color-on-surface: #dfe2eb;
+  --color-on-surface-variant: #baccb0;
+  --color-on-primary: #053900;
+  --color-on-primary-container: #107100;
+  
+  --color-outline: #85967c;
+  --color-outline-variant: #3c4b35;
+  
+  --color-background: #10141a;
+  --color-foreground: #dfe2eb;
+
+  --font-display: 'Manrope', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #10141a;
+  color: #dfe2eb;
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography Utility Classes */
+.text-display-lg {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.text-display-sm {
+  font-family: var(--font-display);
+  font-size: 2.25rem;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.text-title-sm {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.text-body-md {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.text-label-md {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+
+.text-label-sm {
+  font-family: var(--font-body);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+
+/* Glassmorphism Classes */
+.glass-panel {
+  background-color: rgba(49, 53, 60, 0.4);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.health-pulse {
+  box-shadow: inset 0 0 20px rgba(121, 255, 91, 0.05);
+}
+
+/* Kinetic Interaction Classes */
+.btn-primary {
+  background-color: #39FF14;
+  color: #053900;
+  box-shadow: 0 0 4px #39FF14;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 0 16px #39FF14;
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background-color: rgba(4, 169, 175, 0.6);
+  color: #fff;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-weight: 600;
+}
+
+.btn-secondary:hover {
+  background-color: rgba(4, 169, 175, 0.8);
+}
+
+/* Floating Elevation / Atmospheric Depth */
+.floating-shadow {
+  box-shadow: 0 10px 40px 0 rgba(223, 226, 235, 0.04);
+}
+
+/* Ghost borders */
+.ghost-border {
+  border: 1px solid rgba(60, 75, 53, 0.15);
+}
+
+/* Animations */
+.transition-premium {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
